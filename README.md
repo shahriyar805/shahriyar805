@@ -58,7 +58,7 @@ Interactive Sudoku game with API integration and instant answer validation.
 ---
 
 ### 🐍 Snake Game
-**React · Canvas API · TailwindCSS**
+**React · TailwindCSS**
 
 Classic Snake game built with React.
 - Collision detection and scoring
