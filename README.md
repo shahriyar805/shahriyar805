@@ -24,7 +24,7 @@ Here are some ideas to get you started:
 
 Frontend Developer specializing in **React**, **Next.js**, and **TypeScript**. Computer Engineering graduate from Ferdowsi University of Mashhad. I build performant, accessible web applications with a focus on clean code and great user experiences.
 
-- 🔭 Currently working on: **Wild Oasis** — A full-stack hotel booking platform
+- 🔭 Currently working on: **The Wild Oasis Website** — A full-stack hotel booking platform
 - 🌱 Learning: **Next.js** and **PostgreSQL** for backend development
 - 👨‍💻 Internship: **Kamaan House of Robotics** (Frontend Developer Intern)
 - 📫 How to reach me: [LinkedIn](https://linkedin.com/in/shahriyar-boloursaz-b320261a1) | [Email](boloursazs@gmail.com)
