@@ -57,17 +57,6 @@ Interactive Sudoku game with API integration and instant answer validation.
 
 ---
 
-### 🐍 Snake Game
-**React · TailwindCSS**
-
-Classic Snake game built with React.
-- Collision detection and scoring
-- Progressive difficulty
-
-🔗 [View Repository](https://github.com/shahriyar805/snake-game-react)
-
----
-
 ### 🌍 Countries Information Dashboard
 **React · TypeScript · Context API · TailwindCSS**
 
@@ -77,6 +66,17 @@ Country information dashboard with dark mode and responsive design.
 - Custom responsive grid
 
 🔗 [View Repository](https://github.com/shahriyar805/rest-countries-api)
+
+---
+
+### 🐍 Snake Game
+**React · TailwindCSS**
+
+Classic Snake game built with React.
+- Collision detection and scoring
+- Progressive difficulty
+
+🔗 [View Repository](https://github.com/shahriyar805/snake-game)
 
 ## 🛠️ Tech Stack
 
@@ -90,7 +90,3 @@ Country information dashboard with dark mode and responsive design.
 ## 📊 GitHub Stats
 
 ![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=shahriyar805&show_icons=true&theme=default)
-
----
-
-*Open to frontend development opportunities in Iran and worldwide*
